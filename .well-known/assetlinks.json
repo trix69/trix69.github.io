@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.trix69.violintoolkit",
+      "sha256_cert_fingerprints": [
+        "CF:01:B6:A4:23:09:49:F5:D5:79:41:A7:46:66:E2:3F:08:A9:7C:A3:E0:BE:00:F8:21:78:E5:15:BE:05:6F:45",
+        "C6:C6:03:96:32:FF:1A:80:DB:4B:1E:D7:18:63:93:03:6E:8E:FA:AA:A8:AE:10:B8:F0:24:27:51:B3:D7:57:C6"
+      ]
+    }
+  }
+]
