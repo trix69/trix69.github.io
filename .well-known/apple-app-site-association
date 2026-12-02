@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["HCJ3BKVPHS.io.github.trix69.violintoolkit"],
+        "components": [
+          { "/": "/violin-toolkit/", "comment": "Violin Toolkit: the app page, any #tool or #t=piece" },
+          { "/": "/violin-toolkit/index.html" }
+        ]
+      }
+    ]
+  }
+}
